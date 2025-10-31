@@ -1,0 +1,33 @@
+# 🗒️ Notes – CS201P Programming Fundamentals
+
+**Virtual University of Pakistan**
+
+---
+
+### Included Files
+- Assignment `.cpp` source files  
+- Lab practice files  
+- Notes and reference snippets  
+
+---
+
+### 🧰 Development Environment
+- **Compiler:** Dev-C++  
+- **Language:** C++ (Standard)  
+
+---
+
+### ⚠️ Submission Rules
+1. Submit only the `.cpp` file on VULMS.  
+2. Do **not** use `printf` or `scanf`.  
+3. Add meaningful comments in your code.  
+4. Always include your real **VU Student ID** in your program.  
+5. Keep a **backup** and push updates to GitHub after every submission.
+
+---
+
+### ✍️ Maintained By
+**Name:** ZILL E ALI  
+**Course:** CS201P – Programming Fundamentals  
+**Semester:** Fall 2025  
+**VU Student**
